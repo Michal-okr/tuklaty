@@ -245,10 +245,11 @@ footer{padding-block:30px 60px;color:var(--muted);font-size:13px;border-top:1px 
   </div>
 
   <div id="kpis" class="kpis"></div>
+  <div class="card" style="margin-top:16px"><h3>Co je nového</h3><p class="sub" id="novinky-sub"></p><ul id="novinky" class="small" style="padding-left:18px;margin:6px 0 0"></ul></div>
   <div style="height:16px"></div>
   <div class="grid g2">
     <div class="card span2">
-      <div class="flex between"><div><h3>Volební období vedle sebe</h3><p class="sub">Rozpočtové roky volebního období: 2010–14 = roky 2011–2014 atd. Rok 2026 jen leden–srpen. Zvýrazněné je vybrané období.</p></div></div>
+      <div class="flex between"><div><h3>Volební období vedle sebe</h3><p class="sub">Rozpočtové roky volebního období: 2010–14 = roky 2011–2014 atd. Rok 2026 jen leden–říjen. Zvýrazněné je vybrané období.</p></div></div>
       <div class="tw"><table class="cmp" id="cmpTable"></table></div>
     </div>
   </div>
@@ -260,7 +261,7 @@ footer{padding-block:30px 60px;color:var(--muted);font-size:13px;border-top:1px 
   <div class="sec-head"><div><div class="eyebrow">Monitor státní pokladny · závěrečné účty</div><h2>Finance obce</h2>
   <p>Konsolidované příjmy a výdaje (bez převodů mezi vlastními účty). Grafy ukazují celou řadu 2010–2026, vybrané období je zvýrazněné a zbytek ztlumený, aby bylo vidět, odkud se vycházelo.</p></div></div>
   <div class="grid g2">
-    <div class="card span2"><h3>Příjmy a výdaje</h3><p class="sub">mil. Kč za rok; 2026 = leden–srpen</p><div class="legend" id="lg-pv"></div><div class="chart" id="ch-pv"></div></div>
+    <div class="card span2"><h3>Příjmy a výdaje</h3><p class="sub">mil. Kč za rok; 2026 = leden–říjen</p><div class="legend" id="lg-pv"></div><div class="chart" id="ch-pv"></div></div>
     <div class="card"><h3>Saldo hospodaření</h3><p class="sub">příjmy minus výdaje, mil. Kč</p><div class="chart" id="ch-saldo"></div></div>
     <div class="card"><h3>Peníze na účtech obce k 31. 12.</h3><p class="sub">mil. Kč; 2026 stav k 30. 6.; bez účtů škol</p><div class="chart" id="ch-ucty"></div></div>
     <div class="card"><h3>Skladba příjmů</h3><p class="sub">mil. Kč</p><div class="legend" id="lg-prij"></div><div class="chart" id="ch-prij"></div></div>
@@ -275,7 +276,8 @@ footer{padding-block:30px 60px;color:var(--muted);font-size:13px;border-top:1px 
   <div class="sec-head"><div><div class="eyebrow">úvěry · svazková škola · tělocvična · rozpočtový výhled</div><h2>Dluhy, závazky a výhled</h2>
   <p>Co obec splácí, co už podepsala a s čím počítá rozpočtový výhled na roky 2027–2028. Částky ze zápisů a výhledu jsou plánové; kde jde o odhad, je to uvedeno.</p></div></div>
   <div class="grid g2">
-    <div class="card span2"><h3>Rozpočet 2026 a výhled 2027–2028</h3><p class="sub">mil. Kč; skutečnost 2023–2025, 2026 schválený rozpočet, 2027–2028 střednědobý výhled (výdaje bez krátkodobého úvěru, který se v roce 2027 přijme i splatí)</p><div class="legend" id="lg-vh"></div><div class="chart" id="ch-vh"></div></div>
+    <div class="card span2"><h3>Rozpočet 2027</h3><p class="sub" id="r27-sub"></p><div id="r27"></div></div>
+    <div class="card span2"><h3>Rozpočet 2026 a výhled 2027–2028</h3><p class="sub">mil. Kč; skutečnost 2023–2025, 2026 schválený rozpočet, 2027–2028 střednědobý výhled z prosince 2025 (výdaje bez krátkodobého úvěru, který se v roce 2027 přijme i splatí). Schválený rozpočet 2027 je v kartě výše; běžné a investiční výdaje v něm rozdělené nejsou.</p><div class="legend" id="lg-vh"></div><div class="chart" id="ch-vh"></div></div>
     <div class="card span2"><h3>Časová osa závazků</h3><p class="sub">úvěry, splátkové závazky a smluvní platby</p><div id="gantt-z" class="gantt"></div></div>
     <div class="card"><h3>Svazková škola Český Brod – Doubravčice</h3><p class="sub">platby Tuklat za 80 rezervovaných míst (celkem 24 mil. Kč)</p><div class="legend" id="lg-sk"></div><div class="chart" id="ch-sk"></div><div id="sk-info" class="small ink2"></div></div>
     <div class="card"><h3>Přístavba tělocvičny a 2 učeben ZŠ</h3><p class="sub">investor obec Tuklaty, bez dotace</p><div id="tv-info"></div></div>
@@ -388,7 +390,7 @@ footer{padding-block:30px 60px;color:var(--muted);font-size:13px;border-top:1px 
 </div></section>
 </main>
 
-<footer><div class="wrap">Neoficiální přehled sestavený z veřejně dostupných dat, stav k 11. 10. 2026. Nejde o oficiální výstup obce Tuklaty ani o výpis z jejích účtů; závazné jsou původní dokumenty, na které vedou odkazy. Mapové podklady a ortofoto © ČÚZK (CC BY 4.0).</div></footer>
+<footer><div class="wrap">Neoficiální přehled sestavený z veřejně dostupných dat, stav k 22. 12. 2026. Nejde o oficiální výstup obce Tuklaty ani o výpis z jejích účtů; závazné jsou původní dokumenty, na které vedou odkazy. Mapové podklady a ortofoto © ČÚZK (CC BY 4.0).</div></footer>
 <div id="tip" role="tooltip"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -427,7 +429,7 @@ const OLD_TERMS = [
   { k: 'o2002', label: '2002–2006', from: 2003, to: 2006, term: '2002-2006', elect: '2002', d0: '2002-11-01', d1: '2006-10-20', old: true },
   { ...TERMS[0], old: true },
 ];
-// Nově zvolené zastupitelstvo (volby 9.–10. 10. 2026) – jen pro sekci Zastupitelstvo, zasedání zatím nejsou.
+// Současné zastupitelstvo (volby 9.–10. 10. 2026, ustavující zasedání 2. 11. 2026) – zatím jen pro sekci Zastupitelstvo (finance 2027+ nejsou).
 const NEW_TERM = { k: 'n2026', label: '2026–2030', from: 2027, to: 2030, term: '2026-2030', elect: '2026', d0: '2026-10-10', d1: '2030-10-31', fresh: true };
 const ALL_ZTERMS = [...OLD_TERMS, ...TERMS.slice(1), NEW_TERM];
 const PERIODS = [{ k: 'all', label: 'Celá historie' }, ...TERMS.slice(1), { k: 'custom', label: 'Vlastní' }];
@@ -616,7 +618,7 @@ function popAt(y) { const p = D.demo.population; return p[y] ?? null; }
 /* ---------- render ---------- */
 function renderPeriodUI() {
   const seg = $('#seg'); seg.replaceChildren();
-  PERIODS.forEach(p => { const b = el('button', { type: 'button', 'aria-pressed': S.p === p.k ? 'true' : 'false', text: p.k === 't2022' ? p.label + ' (nyní)' : p.label }); b.addEventListener('click', () => { S.p = p.k; save(); renderAll(); }); seg.append(b); });
+  PERIODS.forEach(p => { const b = el('button', { type: 'button', 'aria-pressed': S.p === p.k ? 'true' : 'false', text: p.k === 't2022' ? p.label + ' (minulé)' : p.label }); b.addEventListener('click', () => { S.p = p.k; save(); renderAll(); }); seg.append(b); });
   $('#custom').hidden = S.p !== 'custom';
   const R = range(); $('#plabel').textContent = 'Zobrazeno: ' + R.label;
 }
@@ -625,8 +627,12 @@ function save() { try { localStorage.setItem('tk-period', JSON.stringify(S)); } 
 function renderFacts() {
   const f = D.demo.facts;
   const pop = D.demo.population['2025'];
-  const items = [['Obyvatel (31. 12. 2025)', NF.format(pop)], ['Rozloha', '816,6 ha'], ['IČO', f.ico], ['Kód obce', f.kod_obce], ['Starostka', 'Monika Petrisková (do ustavujícího zasedání 2. 11. 2026)'], ['Volby do ZO 9.–10. 10. 2026', 'účast 38,3 %, jediná kandidátka']];
+  const items = [['Obyvatel (31. 12. 2025)', NF.format(pop)], ['Rozloha', '816,6 ha'], ['IČO', f.ico], ['Kód obce', f.kod_obce], ['Starosta', 'Tomáš Kolínský (od 2. 11. 2026)'], ['Místostarostka', 'Monika Petrisková'], ['Volby do ZO 9.–10. 10. 2026', 'účast 38,3 %, jediná kandidátka']];
   $('#facts').replaceChildren(...items.map(([a, b]) => el('span', {}, a + ': ', el('b', { text: b }))));
+}
+function renderNovinky() {
+  const N = D.novinky || []; $('#novinky-sub').textContent = 'Vybrané aktuality, úřední deska a zastupitelstvo od poslední aktualizace stránky (11. 10. 2026)';
+  $('#novinky').replaceChildren(...N.map(n => el('li', { style: 'margin:3px 0' }, el('b', { text: czDate(n.d) + ': ' }), n.t + ' ', n.url ? link(n.url, n.lt || 'zdroj') : null)));
 }
 function renderHero() {
   const g = GEO.boundary; if (!g) return; const svg = $('#heroSvg'); svg.replaceChildren();
@@ -673,11 +679,11 @@ function renderKPIs() {
   add('Investice za období', mil(inv.s), 'mil. Kč', `${nf0.format(inv.s / vy.s * 100)} % všech výdajů`);
   add('Přijaté dotace a transfery', mil(dot.s), 'mil. Kč', `${nf0.format(dot.s / pr.s * 100)} % příjmů`);
   const ue = lastIn('ucty', RR); const ub = R.all ? { y: 2010, v: D.finance.years[2010].ucty } : firstBefore('ucty', RR);
-  let uv = ue?.v, uy = ue?.y; if (inR(2026, RR) && !R.all) { uv = D.finance.stav2026.stav_bu_obec; uy = '30. 6. 2026'; }
+  let uv = ue?.v, uy = ue?.y; if (inR(2026, RR) && !R.all) { uv = D.finance.stav2026.stav_bu_obec; uy = '30. 9. 2026'; }
   add(`Na účtech obce (${uy})`, mil(uv), 'mil. Kč', ub ? `${uv >= ub.v ? '+' : ''}${mil(uv - ub.v)} mil. oproti konci ${ub.y}` : '', uv >= (ub?.v ?? 0) ? 'up' : 'down');
   const ae = lastIn('aktiva', RR); const ab = R.all ? { y: 2010, v: D.finance.years[2010].aktiva } : firstBefore('aktiva', RR);
   add(`Majetek, aktiva (${ae?.y})`, mil(ae?.v), 'mil. Kč', ab ? `${ae.v >= ab.v ? '+' : ''}${mil(ae.v - ab.v)} mil. oproti ${ab.y}` : '', 'up');
-  const de = lastIn('dluh', RR); let dv = de?.v ?? 0, dy = de?.y; if (inR(2026, RR) && !R.all) { dv = D.finance.stav2026.dluh; dy = '30. 6. 2026'; }
+  const de = lastIn('dluh', RR); let dv = de?.v ?? 0, dy = de?.y; if (inR(2026, RR) && !R.all) { dv = D.finance.stav2026.dluh; dy = '30. 9. 2026'; }
   add(`Dluh (${dy})`, mil(dv), 'mil. Kč', dv ? 'z toho 4 mil. dlouhodobý závazek (ne úvěr)' : 'bez dluhu');
   const zs = D.zasedani.filter(z => inDate(z.d, R) && z.p != null);
   const att = zs.length ? zs.reduce((a, z) => a + z.p / z.n, 0) / zs.length * 100 : null;
@@ -723,7 +729,7 @@ function renderCmp() {
   const t = $('#cmpTable'); t.replaceChildren();
   const hr = el('tr', {}, el('th', { text: 'Ukazatel' })); ts.forEach(x => hr.append(el('th', { class: 'r' + (x.k === cur ? ' cur' : ''), text: x.label + (x.k === 't2022' ? ' *' : '') }))); t.append(el('thead', {}, hr));
   const tb = el('tbody'); rows.forEach(([l, f]) => { const r = el('tr', {}, el('td', { text: l })); A.forEach((a, i) => r.append(el('td', { class: 'r' + (ts[i].k === cur ? ' cur' : ''), text: f(a) }))); tb.append(r); }); t.append(tb);
-  t.append(el('caption', { style: 'caption-side:bottom;text-align:left;padding:8px 10px;font-size:12px;color:var(--muted)', text: '* 2022–2026: finance za 2023–2025 + leden–srpen 2026, stav účtů, aktiv a dluhu k 30. 6. 2026. Zápisy ze zasedání jsou na webu obce od roku 2012, období 2010–2014 je proto neúplné.' }));
+  t.append(el('caption', { style: 'caption-side:bottom;text-align:left;padding:8px 10px;font-size:12px;color:var(--muted)', text: '* 2022–2026: finance za 2023–2025 + leden–říjen 2026, stav účtů, aktiv a dluhu k 30. 9. 2026. Zápisy ze zasedání jsou na webu obce od roku 2012, období 2010–2014 je proto neúplné.' }));
 }
 function renderInsights() {
   const y = D.finance.years;
@@ -731,8 +737,8 @@ function renderInsights() {
   const items = [
     ['Obec se od roku 2005 zvětšila o 72 %', `Z historického minima 651 obyvatel (2005) na ${NF.format(D.demo.population['2025'])} na konci roku 2025. Přírůstek tvoří hlavně přistěhovalí; nejvíc lidí žilo v obci dosud v roce 1930 (958) a tento počet je dávno překonán.`],
     ['Rozpočet je skoro pětkrát větší než v roce 2010', `Příjmy vzrostly z ${mil(y[2010].prijmy)} mil. Kč (2010) na ${mil(y[2025].prijmy)} mil. Kč (2025). Daňové příjmy rostou spolu s počtem obyvatel: ${mil(y[2010].dan)} → ${mil(y[2025].dan)} mil. Kč.`],
-    ['Rezervy na účtech klesly', `Na účtech obce bylo nejvíc ${mil(y[2023].ucty)} mil. Kč (konec 2023). Do konce roku 2025 klesly na ${mil(y[2025].ucty)} mil. Kč kvůli dětské skupině, splátce svazkové škole (8,4 mil.) a dalším investicím. K 30. 6. 2026 bylo na účtech ${mil(D.finance.stav2026.stav_bu_obec)} mil. Kč.`, 'warn'],
-    ['Tělocvična stojí na prodeji pozemku', 'Přístavba stojí po dodatku č. 1 (září 2026) 25,4 mil. Kč bez DPH, tedy asi 30,7 mil. Kč s DPH. Obec ji financuje překlenovacím úvěrem České spořitelny (odhadem 32 mil.). Ten má splatit prodej pozemku 400/8 v Tlustovousích pro domov seniorů, od kterého se čeká nejméně 30 mil. Kč. Koncesní řízení zatím běží.', 'warn'],
+    ['Rezervy na účtech klesly', `Na účtech obce bylo nejvíc ${mil(y[2023].ucty)} mil. Kč (konec 2023). Do konce roku 2025 klesly na ${mil(y[2025].ucty)} mil. Kč kvůli dětské skupině, splátce svazkové škole (8,4 mil.) a dalším investicím. K 30. 9. 2026 bylo na účtech ${mil(D.finance.stav2026.stav_bu_obec)} mil. Kč, k 31. 10. 2026 podle rozpočtu 2027 jen 3,2 mil. Kč.`, 'warn'],
+    ['Tělocvična stojí na prodeji pozemku', 'Přístavba stojí po dodatku č. 1 (září 2026) 25,4 mil. Kč bez DPH, tedy asi 30,7 mil. Kč s DPH. Obec ji financuje překlenovacím úvěrem České spořitelny (odhadem 32 mil.). Ten má splatit prodej pozemku 400/8 v Tlustovousích pro domov seniorů, Z koncesního řízení vzešla kupní cena 31 mil. Kč (koncesionář AHC a.s.), záměr prodeje byl zveřejněn 14. 12. 2026. Rozpočet 2027 je navíc schodkový o 19,9 mil. Kč, které se mají krýt úvěrem.', 'warn'],
     ['Svazková škola: zbývá doplatit 13,2 mil.', 'Za 80 míst ve svazkové škole Český Brod – Doubravčice obec zaplatí celkem 24 mil. Kč. Zatím uhradila asi 10,8 mil.; výhled počítá se 6 mil. Kč v roce 2027 a 4 mil. Kč v roce 2028. Tuklaty nejsou členem svazku, jsou smluvní partner bez hlasovacího práva.'],
     ['Pravidlo 60 % nikdy porušeno nebylo', `Dluh obce se pohyboval nejvýš na ${nf1.format(maxPct)} % průměru příjmů (2023). Hranice je 60 %. Přezkumy za roky 2023–2025 nenašly chyby ani nedostatky.`],
   ];
@@ -782,6 +788,18 @@ function renderVyhled() {
   const planned = new Set(['2026', '2027', '2028']);
   // grouped: příjmy vs stacked výdaje -> draw as two charts? Use grouped bars with 3 series for clarity
   barChart('ch-vh', { xs, series: [{ label: 'Příjmy', color: '--s1', vals: P }, { label: 'Běžné výdaje', color: '--s7', vals: Vb }, { label: 'Investiční výdaje', color: '--s2', vals: Vk }], unit: ' mil. Kč', planned, height: 250 });
+  // rozpočet 2027
+  const B7 = D.finance.budget2027;
+  if (B7) {
+    $('#r27-sub').replaceChildren(`${B7.dokument}. Příjmy ${milU(B7.prijmy)}, výdaje ${milU(B7.vydaje)}, schodek ${milU(-B7.saldo)} krytý úvěrem. `, link(B7.url, 'dokument'));
+    const r7 = $('#r27'); r7.replaceChildren();
+    const kp = el('div', { class: 'kpis', style: 'margin-bottom:10px' });
+    [['Příjmy 2027', milU(B7.prijmy)], ['Výdaje 2027', milU(B7.vydaje)], ['Schodek (z úvěru)', milU(-B7.saldo)], ['Peníze obce k 31. 10. 2026', milU(B7.stavProstredku_31_10_2026)]].forEach(([l, v]) => kp.append(el('div', { class: 'kpi' }, el('div', { class: 'l', text: l }), el('div', { class: 'v', style: 'font-size:20px', text: v }))));
+    r7.append(kp);
+    const mk = (id, cap, rows) => { const t = el('table', { id }); r7.append(el('h4', { style: 'margin:10px 0 4px', text: cap }), el('div', { class: 'tw' }, t)); table(id, ['Skupina', ...B7.sloupce.map(s => ({ t: s, r: 1 }))], rows.map(r => ({ _cls: r[0] === 'Celkem' ? 'tot' : '', c: [r[0] === 'Celkem' ? el('b', { text: 'Celkem' }) : r[0], ...r.slice(1).map(v => nf0.format(v / 1000))] }))); };
+    mk('r27p', 'Příjmy (tis. Kč)', B7.prijmy_skupiny); mk('r27v', 'Výdaje (tis. Kč)', B7.vydaje_skupiny);
+    r7.append(el('ul', { class: 'small ink2', style: 'padding-left:18px;margin:8px 0 0' }, ...B7.pozn.map(t => el('li', { text: t }))));
+  }
   // gantt zavazky
   const g = $('#gantt-z'); g.replaceChildren(); const x0 = 2012, x1 = 2034;
   const xp = yy => ((yy - x0) / (x1 - x0)) * 100;
@@ -791,10 +809,10 @@ function renderVyhled() {
     const end = z.do ?? 2034; const done = /splaceno/.test(z.stav);
     const bar = el('div', { class: 'gbar', title: `${z.nazev}: ${z.od}–${z.do ?? '?'}` }); bar.style.left = xp(z.od) + '%'; bar.style.width = Math.max(1.2, xp(end + 1) - xp(z.od)) + '%'; bar.style.background = css(done ? '--line-2' : /svazek|DSO/i.test(z.veritel) ? '--s3' : '--s2');
     if (!z.do) bar.style.background = `repeating-linear-gradient(45deg, ${css('--s4')} 0 4px, transparent 4px 8px)`;
-    const now = el('div', { style: `position:absolute;top:0;bottom:0;width:1px;background:${css('--ink')};left:${xp(2026.75)}%;opacity:.5` });
+    const now = el('div', { style: `position:absolute;top:0;bottom:0;width:1px;background:${css('--ink')};left:${xp(2026.97)}%;opacity:.5` });
     g.append(el('div', { class: 'grow' }, el('div', { class: 'nm', title: z.nazev, text: z.nazev }), el('div', { class: 'gtrack' }, bar, now)));
   });
-  g.append(el('div', { class: 'small muted', style: 'margin-top:6px', text: 'Svislá čára = dnešek (říjen 2026). Šedě = splaceno, oranžově = úvěry a splátky, zeleně = svazková škola, šrafovaně = bez určeného konce.' }));
+  g.append(el('div', { class: 'small muted', style: 'margin-top:6px', text: 'Svislá čára = dnešek (prosinec 2026). Šedě = splaceno, oranžově = úvěry a splátky, zeleně = svazková škola, šrafovaně = bez určeného konce.' }));
   table('zavTable', ['Závazek', 'Věřitel', 'Období', { t: 'Částka', r: 1 }, 'Stav', 'Poznámka', 'Zdroj'], D.zavazky.map(z => ({ c: [z.nazev, z.veritel, `${z.od}–${z.do ?? '?'}`, z.castka ? milU(z.castka) : 'nezveřejněno', z.stav, z.castkaPozn + (z.splaceni ? '; splacení: ' + z.splaceni : ''), link(z.url)] })));
   // skola
   const sk = D.skola; const XS = sk.platby.map(p => String(p.rok));
@@ -856,10 +874,10 @@ function renderZast() {
     });
     return btn;
   };
-  [{ v: 'all', label: R0.custom ? `Roky ${R0.label}` : 'Celá historie' }, ...TERMS.slice(1).map(t => ({ v: t.term, k: t.k, label: t.label })), { v: NEW_TERM.term, k: NEW_TERM.k, fresh: true, label: NEW_TERM.label + ' (nově zvolené)' }].forEach(o => zseg.append(mk(o)));
+  [{ v: 'all', label: R0.custom ? `Roky ${R0.label}` : 'Celá historie' }, ...TERMS.slice(1).map(t => ({ v: t.term, k: t.k, label: t.label })), { v: NEW_TERM.term, k: NEW_TERM.k, fresh: true, label: NEW_TERM.label + ' (současné)' }].forEach(o => zseg.append(mk(o)));
   zseg.append(el('span', { class: 'small muted', style: 'align-self:center;margin:0 2px 0 8px', text: 'starší (jen volby):' }));
   OLD_TERMS.forEach(t => zseg.append(mk({ v: t.term, k: t.k, old: true, label: t.label })));
-  $('#zt-note').textContent = ZT && ZT.fresh ? 'Zastupitelstvo zvolené 9.–10. 10. 2026. Zatím se nesešlo; ustavující zasedání se očekává v pondělí 2. 11. 2026.' : ZT && ZT.old ? 'Z tohoto období nejsou zveřejněné zápisy ze zasedání; zobrazeni jsou zvolení zastupitelé, náhradníci a výsledky voleb z volby.cz.' : R0.term ? 'Shoduje se s obdobím vybraným nahoře.' : (zAll ? 'Platí pro celou sekci. Absence a hlasování jsou sečtené přes všechna období.' : 'Platí pro celou sekci Zastupitelstvo; ostatní sekce ukazují ' + R0.label + '.');
+  $('#zt-note').textContent = ZT && ZT.fresh ? 'Zastupitelstvo zvolené 9.–10. 10. 2026. Ustavující zasedání 2. 11. 2026 zvolilo starostou Tomáše Kolínského a místostarostkou Moniku Petriskovou. Finanční údaje se k tomuto období zatím nevztahují.' : ZT && ZT.old ? 'Z tohoto období nejsou zveřejněné zápisy ze zasedání; zobrazeni jsou zvolení zastupitelé, náhradníci a výsledky voleb z volby.cz.' : R0.term ? 'Shoduje se s obdobím vybraným nahoře.' : (zAll ? 'Platí pro celou sekci. Absence a hlasování jsou sečtené přes všechna období.' : 'Platí pro celou sekci Zastupitelstvo; ostatní sekce ukazují ' + R0.label + '.');
   const zs = D.zasedani.filter(z => inDate(z.d, R));
   const zp = zs.filter(z => z.p != null);
   const att = zp.length ? zp.reduce((a, z) => a + z.p / z.n, 0) / zp.length * 100 : null;
@@ -892,7 +910,7 @@ function renderZast() {
   const sKey = tKey || NEW_TERM.term;
   const T = D.terms[sKey]; const sl = $('#slozeni'); sl.replaceChildren();
   const SZ = (D.slozeni || {})[sKey];
-  $('#slozeni-sub').textContent = (tKey ? 'Období ' : 'Nově zvolené zastupitelstvo, období ') + sKey.replace('-', '–') + (SZ ? ` · volby ${SZ.volby} (volby.cz)` : '') + (tKey ? '' : '; starší období vyberete přepínačem v sekci');
+  $('#slozeni-sub').textContent = (tKey ? 'Období ' : 'Současné zastupitelstvo, období ') + sKey.replace('-', '–') + (SZ ? ` · volby ${SZ.volby} (volby.cz)` : '') + (tKey ? '' : '; starší období vyberete přepínačem v sekci');
   if (!T && SZ && SZ.starosta) sl.append(el('p', { style: 'margin:0 0 8px' }, el('b', { text: 'Starosta: ' }), SZ.starosta.jmeno || 'nezjištěno', el('span', { class: 'muted', text: ` (${SZ.starosta.zdroj})` })));
   if (T) {
     if (T.starosta) sl.append(el('p', { style: 'margin:0 0 4px' }, el('b', { text: 'Starosta/ka: ' }), T.starosta));
@@ -907,7 +925,7 @@ function renderZast() {
       sl.append(box);
     });
     const ch = el('div', { style: 'padding-top:8px;border-top:1px solid var(--line)' }, el('b', { text: 'Změny během období: ' }));
-    if (!SZ.zmeny.length) ch.append(document.createTextNode(ZT && ZT.old ? 'nezjištěno (zápisy z tohoto období nejsou zveřejněné).' : !ZT || ZT.fresh ? 'zatím žádné.' : 'žádné (podle zápisů ze zasedání).'));
+    if (!SZ.zmeny.length) ch.append(document.createTextNode(ZT && ZT.old ? 'nezjištěno (zápisy z tohoto období nejsou zveřejněné).' : !ZT || ZT.fresh ? 'zatím žádné (podle zápisů ze zasedání).' : 'žádné (podle zápisů ze zasedání).'));
     else ch.append(el('ul', { style: 'padding-left:18px;margin:4px 0' }, ...SZ.zmeny.map(z => el('li', {}, `${z.d ? czDate(z.d) : 'během období'}: ${z.odchod} (${z.duvod}) → ${z.nastup}, ${z.nahr}. `, z.url ? link(z.url, 'zápis') : null))));
     sl.append(ch);
     if (SZ.pozn) sl.append(el('p', { class: 'small ink2', style: 'margin:8px 0 0', text: SZ.pozn }));
@@ -969,7 +987,7 @@ function renderHlasovani(tKey) {
   const H = tKey ? (D.hlasovani || {})[tKey] : mergedHlasovani();
   const sub = $('#hl-sub'), t = $('#hlTable');
   if (!H) { sub.textContent = 'Pro toto období nejsou zápisy s hlasováním.'; t.replaceChildren(); $('#rzTable').replaceChildren(); $('#rz-sub').textContent = ''; return; }
-  const usn = D.zasedani.filter(z => { const TT = TERMS.find(x => x.term === tKey); return !tKey || (TT && z.d >= TT.d0 && z.d <= TT.d1); }).reduce((a, z) => a + (z.u || 0), 0);
+  const usn = D.zasedani.filter(z => { const TT = ALL_ZTERMS.find(x => x.term === tKey); return !tKey || (TT && z.d >= TT.d0 && z.d <= TT.d1); }).reduce((a, z) => a + (z.u || 0), 0);
   sub.textContent = `${tKey ? tKey.replace('-', '–') : 'Všechna období 2012–2026'}: ${H.hlasovani} hlasování ze zápisů${usn ? ` (zápisy uvádějí ${usn} usnesení)` : ''}. Hlas je přiřazen jménu jen tam, kde to zápis umožňuje: jmenovitým seznamem, nebo „všichni přítomní“ při známé docházce. Jinak je veden jako nepřiřazený. ${H.nejista} hlasování s nesouhlasícím součtem hlasů jsou vyřazena.${!tKey || tKey === '2010-2014' ? ' Zápisy jsou zveřejněné až od roku 2012.' : ''}`;
   legend('lg-hl', [{ label: 'pro', color: '--s3' }, { label: 'proti', color: '--s8' }, { label: 'zdržel/a se', color: '--s4' }, { label: 'nepřiřazeno', color: '--line-2' }]);
   const rows = Object.entries(H.clenove).map(([n, m]) => ({ n, ...m, tot: m.pro + m.proti + m.zdrzel + m.neprirazeno })).sort((a, b) => (b.proti + b.zdrzel) - (a.proti + a.zdrzel) || a.n.localeCompare(b.n, 'cs'));
@@ -1251,7 +1269,7 @@ function renderSources() {
   $('#method').replaceChildren(...[
     'Příjmy a výdaje jsou konsolidované (bez převodů mezi vlastními účty obce), jak je uvádí Monitor státní pokladny. Nekonsolidované součty v závěrečných účtech mohou být vyšší.',
     'Volební období se v tabulkách finančně počítá od prvního celého rozpočtového roku: 2022–2026 = roky 2023–2026. Zasedání a pozemkové převody se řadí podle data voleb.',
-    'Rok 2026 je neúplný: příjmy a výdaje za leden–srpen, stav účtů, majetku a dluhu k 30. 6. 2026.',
+    'Rok 2026 je neúplný: příjmy a výdaje za leden–říjen, stav účtů, majetku a dluhu k 30. 9. 2026.',
     'Docházka je ověřená ze jmenného seznamu přítomných a omluvených v každém zápisu a zkontrolovaná proti počtu hlasů. Věta „konstatoval/a, že je přítomno X“ udává jen stav při zahájení a v některých zápisech je chybná (např. 7/2023 a 8/2023). Pozdní příchod se počítá jako účast a je u zasedání poznamenán.',
     'Hodnoty označené jako odhad nebo dopočet nejsou přímo uvedené v dokumentu (např. výše úvěru na tělocvičnu podle rozpočtového opatření).',
     'Jména fyzických osob u pozemkových převodů nejsou uvedena.',
@@ -1262,7 +1280,7 @@ function renderSources() {
     'Zápisy 3, 5 a 6/2012, 5/2013, 9/2017.',
     'Výše úvěrových rámců České spořitelny na dětskou skupinu a tělocvičnu nejsou zveřejněné.',
     'Původ dlouhodobého závazku 4 mil. Kč na účtu 459 (od 2023) se nepodařilo ověřit.',
-    'Starostu pro období 2026–2030 zvolí až ustavující zasedání nového zastupitelstva (očekává se 2. 11. 2026).',
+    'Zápis ze zasedání 9/2026 (15. 12. 2026) zatím není zveřejněný; u zasedání jsou jen body z pozvánky a videozáznam.',
     'Dokončené byty za rok 2025 po obcích: ČSÚ ukončil sadu „Dokončené byty v obcích“ (poslední vydání 1997–2024) a v databázi MOS zatím rok 2025 pro obce není.',
   ].map(t => el('li', { text: t })));
   const S0 = [
@@ -1295,7 +1313,7 @@ async function boot() {
   const pf = $('#pf'), pt = $('#pt'); for (let y = 2010; y <= 2026; y++) { pf.append(el('option', { value: y, text: y })); pt.append(el('option', { value: y, text: y })); }
   pf.value = S.from; pt.value = S.to;
   pf.addEventListener('change', () => { S.from = +pf.value; save(); renderAll(); }); pt.addEventListener('change', () => { S.to = +pt.value; save(); renderAll(); });
-  renderFacts(); renderHero(); renderInsights(); renderSources();
+  renderFacts(); renderNovinky(); renderHero(); renderInsights(); renderSources();
   renderAll();
   try { initMap(); } catch (e) { $('#map').textContent = 'Mapu se nepodařilo zobrazit: ' + e.message; }
   let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { renderAll(); renderHero(); }, 200); });
